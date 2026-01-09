@@ -422,9 +422,9 @@ export default function Hero() {
           <button style={styles.mobileMenuClose} onClick={() => setIsMenuOpen(false)}>
             <X size={28} />
           </button>
-          <a href="#services" style={{...styles.navLink, fontSize: '1.25rem'}} onClick={() => setIsMenuOpen(false)}>Services</a>
-          <a href="#solutions" style={{...styles.navLink, fontSize: '1.25rem'}} onClick={() => setIsMenuOpen(false)}>Solutions</a>
+          <a href="#home" style={{...styles.navLink, fontSize: '1.25rem'}} onClick={() => setIsMenuOpen(false)}>Home</a>
           <a href="#about" style={{...styles.navLink, fontSize: '1.25rem'}} onClick={() => setIsMenuOpen(false)}>About</a>
+          <a href="#services" style={{...styles.navLink, fontSize: '1.25rem'}} onClick={() => setIsMenuOpen(false)}>Services</a>
           <a href="#contact" style={{...styles.navLink, fontSize: '1.25rem'}} onClick={() => setIsMenuOpen(false)}>Contact</a>
           <button style={{...styles.ctaButton, marginTop: '1rem'}}>
             Get Started
